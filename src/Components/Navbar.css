@@ -1,0 +1,35 @@
+.navbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(5,8,22,.8);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.navbar h2{
+color:#a855f7;
+font-size:30px;
+}
+
+.navbar ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+.navbar a:hover{
+color:#a855f7;
+}
